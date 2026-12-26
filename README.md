@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi Soy Andrés Felipe Mongui 👋
 
-<!--
-**AndresFelipeMongui/AndresFelipeMongui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 Estudiante universitario | Desarrollo de Software | Ingeniería de Sistemas y Computacion
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mí
+
+## 🛠️ Tecnologías y herramientas
+-Java
+-Python
+### Herramientas
+- Git
+- GitHub
+- Docker
+
+
+## 📊 Estadísticas de GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AndresFelipeMongui&show_icons=true&theme=tokyonight)
